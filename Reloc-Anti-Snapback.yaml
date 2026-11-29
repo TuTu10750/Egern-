@@ -1,0 +1,6 @@
+# 规则名称: Reloc Anti-Snapback
+# 说明: 拦截苹果 Wi-Fi/蜂窝定位验证域名，防止虚拟定位被拉回真实位置，不影响苹果地图。
+
+domain_set:
+  - gs-loc.apple.com
+  - gs-loc-cn.apple.com
